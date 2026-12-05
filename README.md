@@ -1,6 +1,8 @@
 # Treinando-uma-IA-de-aprendizagem-atividade-DIO-sobre-Jacques-Costeau
 
-Este repositório apresenta a criação de um **segundo cérebro no NotebookLM** dedicado à trajetória de **Jacques-Yves Cousteau** (1910–1997), destacando sua carreira como oficial naval, oceanógrafo, inventor, documentarista e defensor da conservação marinha, bem como suas contribuições para a vida oceânica e para a prática do mergulho.
+Este repositório apresenta a criação de um **segundo cérebro no Gemini Notebook** dedicado à trajetória de **Jacques-Yves Cousteau** (1910–1997), destacando sua carreira como oficial naval, oceanógrafo, inventor, documentarista e defensor da conservação marinha, bem como suas contribuições para a vida oceânica e para a prática do mergulho.
+
+O notebook sobre o tema pode ser acessado em https://notebook.google.com/notebook/54ab9e8b-c35e-4a93-ae5a-85a3d0584636
 
 ---
 
